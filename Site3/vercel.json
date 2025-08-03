@@ -1,0 +1,47 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/#home",
+      "permanent": true
+    },
+    {
+      "source": "/career",
+      "destination": "/#career", 
+      "permanent": true
+    },
+    {
+      "source": "/recruiting",
+      "destination": "/#recruiting",
+      "permanent": true
+    },
+    {
+      "source": "/contacts",
+      "destination": "/#contacts",
+      "permanent": true
+    }
+  ]
+}
